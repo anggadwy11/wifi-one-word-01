@@ -2,6 +2,8 @@
 
 import os
 
+# One word for the speed, then a six-word note: the joke is that the
+# call has slowed past speech into mime.
 LINE = "Dial-up. Video calls communicate through interpretive buffering."
 
 
